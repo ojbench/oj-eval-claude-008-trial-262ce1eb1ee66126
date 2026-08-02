@@ -1,0 +1,10 @@
+# Debug lookup
+
+[456]<48
+
+A<456
+B<[A]
+
+O<B  # Should output '0'
+
+Z<1

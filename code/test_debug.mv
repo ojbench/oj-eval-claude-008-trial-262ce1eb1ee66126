@@ -1,0 +1,6 @@
+# Debug test
+
+A<I
+O<A  # Should output '9' (ASCII 57)
+
+Z<1
