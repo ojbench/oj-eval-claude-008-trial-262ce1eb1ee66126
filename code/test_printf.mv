@@ -1,0 +1,8 @@
+# Simple test: just output 57 as "57"
+
+# ASCII '5' = 53
+# ASCII '7' = 55
+
+O<53
+O<55
+Z<1

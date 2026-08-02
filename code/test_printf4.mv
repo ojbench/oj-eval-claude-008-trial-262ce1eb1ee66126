@@ -1,0 +1,38 @@
+# Test div-10 lookup
+
+A<I
+
+# Mod-100: A % 100 = 57
+[77]<57
+
+# Get mod
+B<20
+C<A
+D<[B+C]
+
+# D = 57
+# Now div-10
+[457]<5
+
+# Get tens
+E<400
+F<D
+G<[E+F]
+
+# G should be 5
+# Convert to ASCII '5' = 53
+[10]<48
+[11]<49
+[12]<50
+[13]<51
+[14]<52
+[15]<53
+
+H<10
+J<G
+K<[H+J]
+
+# K should be 53 ('5')
+O<K
+
+Z<1

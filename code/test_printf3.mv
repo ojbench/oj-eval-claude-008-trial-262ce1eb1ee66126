@@ -1,0 +1,17 @@
+# Test with full tables
+
+A<I
+
+# Mod-100 table at position 20+value
+[77]<57
+
+# Test
+B<20
+C<A
+D<[B+C]
+
+# D should be 57
+# Output D (ASCII 57 = '9')
+O<D
+
+Z<1

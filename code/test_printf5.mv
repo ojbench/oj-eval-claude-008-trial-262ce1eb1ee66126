@@ -1,0 +1,16 @@
+# Debug: check if [457] is set correctly
+
+[457]<5
+
+# Read it back
+A<[457]
+
+# Output A (should be 5, which is ASCII code 5... not a printable char)
+# Instead output A + 48 to get ASCII digit
+[5]<53  # Map 5 -> '5'
+
+B<[A]
+
+O<B
+
+Z<1

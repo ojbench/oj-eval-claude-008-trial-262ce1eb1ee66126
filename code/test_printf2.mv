@@ -1,0 +1,18 @@
+# Test lookup logic
+
+# Read input (will be '9' = 57)
+A<I
+
+# Create mod-100 table
+[57]<57
+
+# Test lookup
+B<[A]
+
+# B should be 57
+# Output B directly (but that outputs ASCII 57 = '9')
+# Instead output B as 50+7
+O<53  # Should output '5'
+O<[A] # Should output '9' (ASCII 57)
+
+Z<1
