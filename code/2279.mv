@@ -1,0 +1,15 @@
+# echo - Echo all input to output
+# Read characters until input ends (becomes 0)
+
+# Mark memory position 0 with value 1
+[0]<1
+
+# Main loop (program loops automatically until Z is set)
+A<I        # Read character
+
+# Check if A is 0 FIRST, before outputting
+B<[A]      # B = mem[A]; if A=0, B=1
+Z<B        # Halt if B=1 (i.e., A was 0)
+
+# Output A (only reached if A is not 0)
+O<A
